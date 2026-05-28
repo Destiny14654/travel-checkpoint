@@ -1,0 +1,115 @@
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar{
+
+    background-color: #111 !important;
+
+    padding: 20px 20px;
+}
+
+/* LOGO */
+
+.navbar-brand{
+
+    font-size: 30px;
+
+    font-weight: bold;
+
+    color: white !important;
+
+    letter-spacing: 2px;
+}
+
+/* NAVIGATION LINKS */
+
+.nav-link{
+
+    color: white !important;
+
+    font-size: 18px;
+
+    margin-left: 20px;
+
+    transition: 0.3s;
+}
+
+/* HOVER EFFECT */
+
+.nav-link:hover{
+
+    color: #ffb6c1 !important;
+}
+
+.hero{
+
+    height: 70vh;
+
+    background-image:
+    url("/images/travel\ hero.jpg");
+
+    background-size: cover;
+
+    background-position: center;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+
+    color: white;
+}
+
+.social-icons i{
+
+    font-size: 25px;
+
+    margin: 10px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.social-icons i:hover{
+
+    color: #ffb6c1;
+}
+
+.social-links{
+
+    margin-top: 15px;
+}
+
+/* LINKS */
+
+.social-links a{
+
+    color: white;
+
+    text-decoration: none;
+
+    margin: 15px;
+
+    font-size: 18px;
+
+    transition: 0.3s;
+}
+
+/* ICONS */
+
+.social-links i{
+
+    margin-right: 5px;
+}
+
+/* HOVER EFFECT */
+
+.social-links a:hover{
+
+    color: #ffb6c1;
+}
